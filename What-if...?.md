@@ -1,0 +1,3 @@
+## What if we started a branch which we do not want to finish
+
+Sometimes you start with an idea and after some commits it turns out that it will not be needed right now. Maybe you cannot estimate if it will be needed in the future. To keep our list of branches clean you can create a pull request and then close it immediately with describing the current state / why we do not want to continue with this path. Then you can delete the corresponding branch. If you want to access it again you find the closed pull request and can simply reopen the branch again. See for example PR [#24](https://github.com/sqe-galerie/bildergalerie/pull/24).
