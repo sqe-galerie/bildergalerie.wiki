@@ -4,7 +4,8 @@
 
 # Start a new feature
 - [ ] Move corresponding issue to "In Progress" in our project backlog
-- [ ] Create a new branch. Consider our branching name agreement: `feature/#<issue-id>/<label>` (e.g `feature/#6/script-reset-databse`)
+- [ ] Pull current `develop` branch
+- [ ] Create a new branch from current `develop` (!). Consider our branching name agreement: `feature/#<issue-id>/<label>` (e.g `feature/#6/script-reset-databse`)
 
 # During the development process
 - [ ] Document decisions (with reason) in the corresponding issue
