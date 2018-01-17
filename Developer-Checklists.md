@@ -19,6 +19,7 @@
 - [ ] Do you understand the meaning of each variable / method name / class?
 - [ ] Does the feature work?
 - [ ] Do we have unit tests for the feature?
+- [ ] Double check usage of the `new` keyword to avoid tightly coupled units
 - [ ] ...
 
 # Finish Review
