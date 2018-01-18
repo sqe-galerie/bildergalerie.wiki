@@ -11,9 +11,9 @@
 - [ ] Document decisions (with reason) in the corresponding issue
 
 # Finish a feature
-- [ ] If you finish any issue add "Close #<issue-id>" in your commit message. This will close the issue after the commit will be merged on `develop`
+- [ ] If you finish any issue add `Close #<issue-id>` in your commit message. This will close the issue after the commit will be merged on `develop`
 - [ ] Create a new pull request to merge your feature branch into `develop` (make sure to choose the project `sqe-galerie/bildergalerie` as base fork and select `develop`)
-- [ ] Link the issue in the description of the PR (e.g. "See #<issue-id>). This allows that the reviewer can directly navigate to the related issue
+- [ ] Link the issue in the description of the PR (e.g. `See #<issue-id>`). This allows that the reviewer can directly navigate to the related issue
 - [ ] Move the issue to "Review" in our project backlog
 
 # Review
@@ -26,4 +26,4 @@
 # Finish Review
 - [ ] Merge pull request
 - [ ] Remove source branch
-- [ ] Go to the issue and add comment "Closed with PR #<pr-id>" and click "Close issue" -- if the issue isn't already closed via a commit message
+- [ ] Go to the issue and add comment `Closed with PR #<pr-id>` and click "Close issue" -- if the issue isn't already closed via a commit message
