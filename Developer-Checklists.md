@@ -27,3 +27,4 @@
 - [ ] Merge pull request
 - [ ] Remove source branch
 - [ ] Go to the issue and add comment `Closed with PR #<pr-id>` and click "Close issue" -- if the issue isn't already closed via a commit message
+- [ ] Delete the feature branch
