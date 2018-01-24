@@ -24,5 +24,5 @@
 
 # Finish Review
 - [ ] Merge pull request
-- [ ] Append "Closes #<issue-id>" to the merge commit message
+- [ ] Append "Closes #<issue-id>" to the merge commit message
 - [ ] Delete the feature branch
