@@ -1,4 +1,4 @@
-We would like to restructure our application in a [Clean Architecture](https://8thlight.com/blog/uncle-bob/2012/08/13/the-clean-architecture.html) style.
+We would like to restructure our application in a [Clean Architecture](https://8thlight.com/blog/uncle-bob/2012/08/13/the-clean-architecture.html) style. Additionally, we would like to have a horizontal and vertical decomposition by splitting the application into layers and slices (by business functionality). See article [Whoops! Where did my architecture go](http://olivergierke.de/2013/01/whoops-where-did-my-architecture-go/) for more information.
 
 With the architecture change we would like to achieve the following goals:
 
