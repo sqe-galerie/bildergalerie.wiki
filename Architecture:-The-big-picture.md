@@ -9,3 +9,24 @@ With the architecture change we would like to achieve the following goals:
 ## Main principles
 WIP ...
 
+## Application use cases
+
+### Exhibition
+* Add/Update an exhibition
+* Delete an exhibition
+* List all exhibitions
+
+### Pictures
+* List all pictures
+* List all pictures of an exhibition
+* List all pictures with specific tag
+* Assign a picture to an exhibition
+* Add/Update a picture
+
+### News
+* Add news article
+* Remove news article
+
+### User
+* Login
+* Logout
