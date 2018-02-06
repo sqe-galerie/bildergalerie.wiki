@@ -15,6 +15,7 @@ With the architecture change we would like to achieve the following goals:
 * The `Application` interface provides all boundaries
 * Golden rule: Classes in the directory `classes/apps` must not have any dependency to the outside of this directory
 * Below `classes/web` the implementations are located. The class `WebApplication` implements the `Application` interface and provides the wired Boundaries.
+* The controller class can access the `WebApplication` object via `$this->application`
 
 ## Application use cases
 
