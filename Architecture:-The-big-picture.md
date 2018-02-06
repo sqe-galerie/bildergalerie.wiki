@@ -7,7 +7,14 @@ With the architecture change we would like to achieve the following goals:
 * Improve the testability on low level (make things replaceable in a easy way)
 
 ## Main principles
-WIP ...
+* We define a boundary class for each application module which grants access to the use cases of the module
+* The use case itself consists of the implementation, a request data structure and optionally a response data structure
+* On module level we provide interfaces to access the database (called repositories, e.g. `ExhibitionRepository`)
+* If the use case requires access to the current user it uses the `Authenticator` interface
+* Any dependencies (Authenticator, Repositories, ...) should be passed as dependency injection
+* The `Application` interface provides all boundaries
+* Golden rule: Classes in the directory `classes/apps` must not have any dependency to the outside of this directory
+* Below `classes/web` the implementations are located. The class `WebApplication` implements the `Application` interface and provides the wired Boundaries.
 
 ## Application use cases
 
