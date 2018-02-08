@@ -8,4 +8,5 @@ TestCafe generates screenshots on test failures and Travis will upload them [to 
 
 **Note** 
 - all screenshots will be delted at 00:00 (crontab)
+- If no screenshots are available the given url response with a 404 error
 - this is a temporary solution only
