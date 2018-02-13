@@ -1,5 +1,19 @@
 ## Exhibition
+
 ### Add/Update an exhibition
+
+| Kurzbeschreibung: | Der Anwender kann Ausstellungen anlegen und seine Angaben später ändern.                                                                                                              |
+|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Priorität:        | 1                                                                                                                                                                            |
+| Anmerkung:        |                                                                                                                                                                              |
+| Offene Punkte:    |                                                                                                                                                                              |
+| Vorbedingung:     | Der Anwender ist Eingeloggt                                                                                                                               |
+| Auslöser:         | Der Anwender klickt auf den Tab-Reiter "Startseite" oder "Gemälde > Ausstellungen". Anschließend klickt er auf den "+"-Button um eine neue Ausstellung anzulegen bzw. auf den Editieren-Button um Informationen einer bestehenden Ausstellung nachträglich anzupassen.                                                                                      |
+| Nachbedingung:    | Die Liste der Ausstellungen wurde aktualisiert                                                                                                                                                                             |
+| Normalablauf:     |  - Dem Anwender wird ein Dialog angezeigt, in dem er Namen und Beschreibung der Ausstellung angeben kann. Durch Klick auf den Bestätigungs-Button wird die Ausstellung angelegt. <br> - Dem Anwender wird ein Dialog angezeigt, n dem er Namen und Beschreibung ändern kann. Durch Klick auf den Bestätigungs-Button werden die Angaben übernommen. |
+| Alternativablauf: |  Der Benutzer bricht den Editier/Anlegen-Dialog ab indem er auf den Abbrechen-Button klickt.                                                                                       |
+
+
 ### Delete an exhibition
 ### List all exhibitions
 
