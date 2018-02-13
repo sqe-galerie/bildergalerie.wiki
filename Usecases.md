@@ -28,5 +28,3 @@
 ## User
 ### Login
 ### Logout
-
-## News
