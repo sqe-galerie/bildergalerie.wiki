@@ -30,6 +30,18 @@
 
 ## Pictures
 ### List all pictures
+
+| Kurzbeschreibung: | Dem Anwender werden alle Bilder die zu einer Ausstellung hinzugefügt wurden angezeigt                                                                                                               |
+|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Priorität:        | 1                                                                                                                                                                            |
+| Anmerkung:        | Dem Anwender werden nur Bilder angezeigt, die einer Ausstellung hinzugefügt wurden, lose Gemälde sind nur im Backend zu sehen |                                                                                                                                                                             |
+| Offene Punkte:    |                                                                                                                                                                              |
+| Vorbedingung:     | Es wurde mindestens eine Ausstellung angelegt und dieser mindestens ein Bild hinzugefügt                                                                                                                               |
+| Auslöser:         | Der Anwender klickt auf den Menüpunkt "Gemälde > Alle Gemälde"                                                                                           |
+| Nachbedingung:    |                                                                                                                                                                              |
+| Normalablauf:     | Es werden alle Gemälde des aktuellen Mandanten angezeigt. Es werden alle Bilder mit einem Vorschaubild gelistet, unabhängig davon in welcher Ausstellung sie sich befinden. |
+| Alternativablauf: | Wenn kein Bild einer Ausstellung hinzugefügt wurde wird eine Meldung angezeigt ( "Die Ausstellung wird in Kürze veröffentlicht" ).                                                                                                |
+
 ### List all pictures of an exhibition
 ### List all pictures with specific tag
 ### Assign a picture to an exhibition
