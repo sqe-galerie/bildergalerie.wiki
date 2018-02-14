@@ -31,7 +31,7 @@
 ## Pictures
 ### List all pictures
 
-| Kurzbeschreibung: | Dem Anwender werden alle Bilder die zu einer Ausstellung hinzugefügt wurden angezeigt                                                                                                               |
+| Kurzbeschreibung: | Dem Anwender werden alle Bilder die zu einer Ausstellung hinzugefügt wurden angezeigt (keine Auswahl einer spezifischen Ausstellung)                                                                                                              |
 |-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Priorität:        | 1                                                                                                                                                                            |
 | Anmerkung:        | Dem Anwender werden nur Bilder angezeigt, die einer Ausstellung hinzugefügt wurden, lose Gemälde sind nur im Backend zu sehen |                                                                                                                                                                             |
@@ -43,6 +43,18 @@
 | Alternativablauf: | Wenn kein Bild einer Ausstellung hinzugefügt wurde wird eine Meldung angezeigt ( "Die Ausstellung wird in Kürze veröffentlicht" ).                                                                                                |
 
 ### List all pictures of an exhibition
+
+| Kurzbeschreibung: | Dem Anwender werden alle Bilder einer Ausstellung angezeigt                                                                                                               |
+|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Priorität:        | 1                                                                                                                                                                            |
+| Anmerkung:        | Unterschied zu 'List all Pictures' use case besteht darin, dass ein bestimmte Ausstellung gewählt werden muss |                                                                                                                                                                             |
+| Offene Punkte:    |                                                                                                                                                                              |
+| Vorbedingung:     | Es wurde mindestens eine Ausstellung angelegt und dieser mindestens ein Bild hinzugefügt                                                                                                                               |
+| Auslöser:         | Der Anwender klickt auf den Menüpunkt "Gemälde > Ausstellungen" und wählt auf der Seite eine Ausstellung mit klick auf den "Ausstellung anschauen" Button |                                                                                          |
+| Nachbedingung:    |                                                                                                                                                                              |
+| Normalablauf:     | Es werden alle Gemälde der gewählten Ausstellung angezeigt. Es werden alle Bilder mit einem Vorschaubild gelistet. |
+| Alternativablauf: | Wenn einer Ausstellung kein Bild hinzugefügt wurde, wird diese nicht auf der Ausstellungsseite gelistet.                                                                                                |
+
 ### List all pictures with specific tag
 ### Assign a picture to an exhibition
 ### Add/Update a picture
