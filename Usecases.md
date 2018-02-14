@@ -76,12 +76,36 @@
 | Anmerkung:        | Ein Bild kann gleichzeitig mehreren Ausstellungen zugeordnet werden |                                                                                                                                                                             |
 | Offene Punkte:    |                                                                                                                                                                              |
 | Vorbedingung:     | Es wurde eine Ausstellung im System hinzugefügt                                                                                                                               |
-| Auslöser:         | Der Anwender loggt sich über *AppURL*/backend oder mit klick auf den Login Button auf der Startseite ein. Über den Menüpunkt "Backend" und dann über den Tab "Gemälde" wird ein loses oder bereits zugeordnetes Gemälde ausgewählt. Auf der "Bild bearbeiten" Seite können dem Gemälde, über das Ausstellungs Dropdown, eine oder mehrere Ausstellungen zugeordnet werden   |                                                                                          |
+| Auslöser:         | Der Anwender loggt sich über *AppURL/backend* oder mit klick auf den Login Button auf der Startseite ein. Über den Menüpunkt "Backend" und dann über den Tab "Gemälde" wird ein loses oder bereits zugeordnetes Gemälde ausgewählt. Auf der "Bild bearbeiten" Seite können dem Gemälde, über das Ausstellungs Dropdown, eine oder mehrere Ausstellungen zugeordnet werden   |                                                                                          |
 | Nachbedingung: | Das hinzugefügte Gemälde ist auf der Ausstellungsseite zu sehen  |                                                                                                                                                                              |
 | Normalablauf:     | Nachdem für ein Gemälde eine Ausstellung hinzugefügt wurde, wird das Gemälde unter "Gemälde > Alle Gemälde" und auf der Ausstellungsseite angezeigt. |
 | Alternativablauf: | Wenn kein Bild einer Ausstellung hinzugefügt wurde wird eine Meldung angezeigt ( "Die Ausstellung wird in Kürze veröffentlicht" )          
 
-### Add/Update a picture
+### Add a picture
+
+| Kurzbeschreibung: | Hinzufügen eines Gemäldes                                                                                                         |
+|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Priorität:        | 1                                                                                                                                                                            |
+| Anmerkung:        | Ein Gemälde kann per Drag n Drop als loses Gemälde hinzugefügt werden, oder über den Button "Neues Gemälde hinzufügen" auf *AppURL/pictures/create* Seite hochgeladen werden                                                                                                                                                                         |
+| Offene Punkte:    |                                                                                                                                                                              |
+| Vorbedingung:     | Der Anwender ist eingeloggt.  Wenn Bild über *AppURL/pictures/create* hinzugefügt wird muss zusätzlich eine Ausstellung existieren                                                                                                                            |
+| Auslöser:         | Über den Menüpunkt "Backend" und dann über den Tab "Gemälde" wird die Gemäldeübersicht angezeigt. **Fall1**: Bilddatei wird per DragNDrop hochgeladen. **Fall2**: Über klick auf den Button "Neues Gemälde hinzufügen" wird auf der Seite *AppURL/pictures/create* mit dem Button "Datei auswählen" ein Bildatei über den FileSelector hochgeladen.
+|    Nachbedingung: | Hinzugefügtes Gemälde ist als loses Gemälde (**Fall1**) oder in Ausstellung vorhanden (**Fall2**)  |                                                                                                                                                                              |
+| Normalablauf:     | **Fall1**: Nachdem ein Gemälde per DragNDrop hochgeldaden wurde ist es im Backend als loses Gemälde vorhanden und kann einer Ausstellung hinzugefügt werden. **Fall2**:Nachdem für ein Gemälde hochgeladen und einer Ausstellung hinzugefügt wurde, wird es unter "Gemälde > Alle Gemälde" und auf der Ausstellungsseite angezeigt. |
+| Alternativablauf: | 
+
+### Update a picture 
+
+| Kurzbeschreibung: | Ändern eines Gemäldes                                                                                                            |
+|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Priorität:        | 2                                                                                                                                                                            |
+| Anmerkung:        |  |                                                                                                                                                                             |
+| Offene Punkte:    |                                                                                                                                                                              |
+| Vorbedingung:     | Der Anwender ist eingeloggt, es sind Gemälde im System vorhanden                                                                                                                             |
+| Auslöser:         | Über den Menüpunkt "Backend" und dann über den Tab "Gemälde" wird die Gemäldeübersicht angezeigt. Mit klick auf das "Stift" Icon in der Zeile des Gemäldes kommt der Anwender auf die "Bild bearbeiten" Seite. Es können Titel, Schlagwörter, Ausstellungen, Material/Technik und beschreibung eines Gemäldes geändert werden. Mit klick auf "Speichern" werden die Änderungen des Anwenders übernommen   |                                                                                          |
+| Nachbedingung: | Geändertes Gemälde wird mit geänderten Titel in Ausstellung und auf "Gemälde -> Alle Gemälde angezeigt".Sonstige geänderte Daten werden auf Detail Seite angezeigt, wenn Bild angeklickt wird. |                                                                                                                                                                              |
+| Normalablauf:     | Nachdem ein Bild geändert wurde müssen auf allen Seiten die geänderten Daten aktualisiert sein ("Gemälde detail" Seite, Seite aller Ausstellungen, "Alle Gemälde" Seite ) |
+| Alternativablauf: | 
 
 ## News
 ### Add news article
