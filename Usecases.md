@@ -4,7 +4,8 @@
 
 | Kurzbeschreibung: | Der Anwender kann Ausstellungen anlegen und seine Angaben später ändern.                                                                                                              |
 |-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Priorität:        | 1                                                                                                                                                                            |
+| Priorität:        | 1    
+| ID                | 101                                                                                                                                                                       |
 | Anmerkung:        |                                                                                                                                                                              |
 | Offene Punkte:    |                                                                                                                                                                              |
 | Vorbedingung:     | Der Anwender ist Eingeloggt                                                                                                                               |
@@ -19,7 +20,8 @@
 
 | Kurzbeschreibung: | Dem Anwender werden alle existierenden Ausstellungen angezeigt                                                                                                               |
 |-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Priorität:        | 1                                                                                                                                                                            |
+| Priorität:        | 1                                                                                                                                                                            
+| ID                | 102  
 | Anmerkung:        |                                                                                                                                                                              |
 | Offene Punkte:    |                                                                                                                                                                              |
 | Vorbedingung:     | Es wurde mindestens eine Ausstellung angelegt                                                                                                                                |
@@ -33,7 +35,8 @@
 
 | Kurzbeschreibung: | Dem Anwender werden alle Bilder die zu einer Ausstellung hinzugefügt wurden angezeigt (keine Auswahl einer spezifischen Ausstellung)                                                                                                              |
 |-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Priorität:        | 1                                                                                                                                                                            |
+| Priorität:        | 1                                                                                                                                                                            
+| ID                | 201
 | Anmerkung:        | Dem Anwender werden nur Bilder angezeigt, die einer Ausstellung hinzugefügt wurden, lose Gemälde sind nur im Backend zu sehen |                                                                                                                                                                             |
 | Offene Punkte:    |                                                                                                                                                                              |
 | Vorbedingung:     | Es wurde mindestens eine Ausstellung angelegt und dieser mindestens ein Bild hinzugefügt                                                                                                                               |
@@ -46,7 +49,8 @@
 
 | Kurzbeschreibung: | Dem Anwender werden alle Bilder einer Ausstellung angezeigt                                                                                                               |
 |-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Priorität:        | 1                                                                                                                                                                            |
+| Priorität:        | 1                                                                                                                                                                            
+| ID                | 202  
 | Anmerkung:        | Unterschied zu 'List all Pictures' use case besteht darin, dass ein bestimmte Ausstellung gewählt werden muss |                                                                                                                                                                             |
 | Offene Punkte:    |                                                                                                                                                                              |
 | Vorbedingung:     | Es wurde mindestens eine Ausstellung angelegt und dieser mindestens ein Bild hinzugefügt                                                                                                                               |
@@ -59,7 +63,8 @@
 
 | Kurzbeschreibung: | Dem Anwender werden alle Bilder, denen ein bestimmtes Schlagwort zugeordnet ist angezeigt                                                                                                               |
 |-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Priorität:        | 2                                                                                                                                                                            |
+| Priorität:        | 2                                                                                                                                                                            
+| ID                | 203
 | Anmerkung:        | Schlagwörter können beim editieren/erstellen von Gemälden gesetzt werden |                                                                                                                                                                             |
 | Offene Punkte:    |                                                                                                                                                                              |
 | Vorbedingung:     | Es wurde mindestens eine Ausstellung angelegt und dieser mindestens 2 Bilder mit unterschiedlichen Schlagwörtern hinzugefügt                                                                                                                               |
@@ -72,7 +77,8 @@
 
 | Kurzbeschreibung: | Einer Ausstellung wird ein Gemälde hinzugefügt                                                                                                               |
 |-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Priorität:        | 1                                                                                                                                                                            |
+| Priorität:        | 1                                                                                                                                                                            
+| ID                | 204
 | Anmerkung:        | Ein Bild kann gleichzeitig mehreren Ausstellungen zugeordnet werden |                                                                                                                                                                             |
 | Offene Punkte:    |                                                                                                                                                                              |
 | Vorbedingung:     | Es wurde eine Ausstellung im System hinzugefügt                                                                                                                               |
@@ -85,7 +91,8 @@
 
 | Kurzbeschreibung: | Hinzufügen eines Gemäldes                                                                                                         |
 |-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Priorität:        | 1                                                                                                                                                                            |
+| Priorität:        | 1                                                                                                                                                                            
+| ID                | 205  
 | Anmerkung:        | Ein Gemälde kann per Drag n Drop als loses Gemälde hinzugefügt werden, oder über den Button "Neues Gemälde hinzufügen" auf *AppURL/pictures/create* Seite hochgeladen werden                                                                                                                                                                         |
 | Offene Punkte:    |                                                                                                                                                                              |
 | Vorbedingung:     | Der Anwender ist eingeloggt.  Wenn Bild über *AppURL/pictures/create* hinzugefügt wird muss zusätzlich eine Ausstellung existieren                                                                                                                            |
@@ -98,7 +105,8 @@
 
 | Kurzbeschreibung: | Ändern eines Gemäldes                                                                                                            |
 |-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Priorität:        | 2                                                                                                                                                                            |
+| Priorität:        | 2                                                                                                                                                                            
+| ID                | 206
 | Anmerkung:        |  |                                                                                                                                                                             |
 | Offene Punkte:    |                                                                                                                                                                              |
 | Vorbedingung:     | Der Anwender ist eingeloggt, es sind Gemälde im System vorhanden                                                                                                                             |
