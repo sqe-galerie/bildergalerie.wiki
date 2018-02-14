@@ -69,6 +69,18 @@
 | Alternativablauf: | Wenn keine Schlagwörter gesetzt wurden, wird das Kästchen mit den Schlagwörtern nicht auf der Seite "Alle Gemälde" angezeigt               
 
 ### Assign a picture to an exhibition
+
+| Kurzbeschreibung: | Einer Ausstellung wird ein Gemälde hinzugefügt                                                                                                               |
+|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Priorität:        | 1                                                                                                                                                                            |
+| Anmerkung:        | Ein Bild kann gleichzeitig mehreren Ausstellungen zugeordnet werden |                                                                                                                                                                             |
+| Offene Punkte:    |                                                                                                                                                                              |
+| Vorbedingung:     | Es wurde eine Ausstellung im System hinzugefügt                                                                                                                               |
+| Auslöser:         | Der Anwender loggt sich über *AppURL*/backend oder mit klick auf den Login Button auf der Startseite ein. Über den Menüpunkt "Backend" und dann über den Tab "Gemälde" wird ein loses oder bereits zugeordnetes Gemälde ausgewählt. Auf der "Bild bearbeiten" Seite können dem Gemälde, über das Ausstellungs Dropdown, eine oder mehrere Ausstellungen zugeordnet werden   |                                                                                          |
+| Nachbedingung: | Das hinzugefügte Gemälde ist auf der Ausstellungsseite zu sehen  |                                                                                                                                                                              |
+| Normalablauf:     | Nachdem für ein Gemälde eine Ausstellung hinzugefügt wurde, wird das Gemälde unter "Gemälde > Alle Gemälde" und auf der Ausstellungsseite angezeigt. |
+| Alternativablauf: | Wenn kein Bild einer Ausstellung hinzugefügt wurde wird eine Meldung angezeigt ( "Die Ausstellung wird in Kürze veröffentlicht" )          
+
 ### Add/Update a picture
 
 ## News
