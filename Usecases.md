@@ -55,7 +55,19 @@
 | Normalablauf:     | Es werden alle Gemälde der gewählten Ausstellung angezeigt. Es werden alle Bilder mit einem Vorschaubild gelistet. |
 | Alternativablauf: | Wenn einer Ausstellung kein Bild hinzugefügt wurde, wird diese nicht auf der Ausstellungsseite gelistet.                                                                                                |
 
-### List all pictures with specific tag
+### List all pictures using a specific tag
+
+| Kurzbeschreibung: | Dem Anwender werden alle Bilder, denen ein bestimmtes Schlagwort zugeordnet ist angezeigt                                                                                                               |
+|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Priorität:        | 2                                                                                                                                                                            |
+| Anmerkung:        | Schlagwörter können beim editieren/erstellen von Gemälden gesetzt werden |                                                                                                                                                                             |
+| Offene Punkte:    |                                                                                                                                                                              |
+| Vorbedingung:     | Es wurde mindestens eine Ausstellung angelegt und dieser mindestens 2 Bilder mit unterschiedlichen Schlagwörtern hinzugefügt                                                                                                                               |
+| Auslöser:         | Der Anwender klickt auf den Menüpunkt "Gemälde > Alle Gemälde". Wenn Schlagwörter hinzugefügt wurden, ist ein Kästchen zu sehen, in dem die Schlagwörter "fliegen". Wird ein Schlagwort angeklickt, wird eine Seite mit allen Bildern die dem Schlagwort zugeordnet sind angezeigt |                                                                                          |
+| Nachbedingung:    |                                                                                                                                                                              |
+| Normalablauf:     | Es werden alle Gemälde mit dem gewählten Schlagwort auf einer Seite angezeigt. Es werden alle Bilder mit einem Vorschaubild gelistet. |
+| Alternativablauf: | Wenn keine Schlagwörter gesetzt wurden, wird das Kästchen mit den Schlagwörtern nicht auf der Seite "Alle Gemälde" angezeigt               
+
 ### Assign a picture to an exhibition
 ### Add/Update a picture
 
