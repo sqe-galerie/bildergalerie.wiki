@@ -20,6 +20,8 @@
 - [ ] Does the feature work?
 - [ ] Do we have unit tests for the feature?
 - [ ] Double check usage of the `new` keyword to avoid tightly coupled units
+- [ ] Check if the types of the method parameters and especially the return values are specified in the php doc comment
+- [ ] Double check if the type `mixed` is really necessary as php doc type specification or if it can be replaced by a concrete type
 - [ ] ...
 
 # Finish Review
