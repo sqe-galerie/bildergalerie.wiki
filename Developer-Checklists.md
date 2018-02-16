@@ -9,6 +9,8 @@
 
 # During the development process
 - [ ] Document decisions (with reason) in the corresponding issue
+- [ ] If you find any bug concerning you current feature take care about it and fix the bug!
+- [ ] If you find any bug which does not respect your current feature at least create [a new bug issue](https://github.com/sqe-galerie/bildergalerie/issues/new)
 
 # Finish a feature
 - [ ] Create a new pull request to merge your feature branch into `develop` (make sure to choose the project `sqe-galerie/bildergalerie` as base fork and select `develop`)
