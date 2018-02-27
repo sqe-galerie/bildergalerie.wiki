@@ -5,4 +5,4 @@
 * alle Bugs, die diesen Issue betreffen, wurden behoben
 * es wurde ein Pull Request auf den `develop` Branch erstellt
 * alle Tests waren erfolgreich (siehe Travis)
-* es wurden alle Review-Kriterien erfüllt
+* es wurden ein Code-Review durchgeführt und alle Kriterien erfüllt
