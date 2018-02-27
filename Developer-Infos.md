@@ -16,3 +16,11 @@ TestCafe generates screenshots on test failures and Travis will upload them [to 
 - all screenshots will be delted at 00:00 (crontab)
 - If no screenshots are available the given url response with a 404 error
 - this is a temporary solution only
+
+## Clear Githubs Image Cache
+Github caches images, e.g. the travis build badge and sonar coverage badge. To clear the cache:
+
+    // run this in the browser console while you are on the github page with broken badges
+    console.log([...document.querySelectorAll('img')].map(x => 'curl -X PURGE '+x.getAttribute('src')).join("\n"))
+
+    // execute the relevant curl-commands in your terminal 
