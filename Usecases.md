@@ -117,8 +117,12 @@
 
 ## News
 ### Add news article
+`todo`
 ### Remove news article
+`todo`
 
 ## User
 ### Login
+`todo`
 ### Logout
+`todo`
