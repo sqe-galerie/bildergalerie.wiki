@@ -18,6 +18,7 @@
 - [ ] Move the issue to "Review" in our project backlog
 
 # Review
+- [ ] Are all criteria of our Definition of Done fulfilled?
 - [ ] Do you understand the meaning of each variable / method name / class?
 - [ ] Does the feature work?
 - [ ] Do we have unit tests for the feature?
