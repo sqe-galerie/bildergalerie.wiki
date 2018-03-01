@@ -35,7 +35,7 @@
 | Erwartetes Ergebnis | Es werden drei Ausstellungen angezeigt                                      |
 | Testergebnisse      | Negativ: Es werden *alle* vorhandenen Ausstellungen angezeigt.       |
 | Konsequenz          | [Issue #68](https://github.com/sqe-galerie/bildergalerie/issues/68) wurde erstellt.             |
-| Erstellungsdatum    | 01.03.2018                                                  |
+| Erstellungsdatum    | 20.01.2018                                                  |
 | Ausführungsdatum    | 01.03.2018 |
 | Ausgeführt von      | Felix                                               |
 
