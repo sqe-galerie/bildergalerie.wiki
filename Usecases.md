@@ -16,9 +16,9 @@
 
 
 ### Delete an exhibition
-### List all exhibitions
+### List exhibitions
 
-| Kurzbeschreibung: | Dem Anwender werden alle existierenden Ausstellungen angezeigt                                                                                                               |
+| Kurzbeschreibung: | Dem Anwender werden die existierenden Ausstellungen angezeigt                                                                                                               |
 |-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Priorität:        | 1                                                                                                                                                                            
 | ID                | 102  
