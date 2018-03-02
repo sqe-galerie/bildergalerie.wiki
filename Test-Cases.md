@@ -31,7 +31,7 @@
 | ID                  | M-03                                                                 |
 | Testbeschreibung    | Auf der Startseite sollen maximal drei Ausstellungen angezeigt werden                           |
 | Voraussetzungen     |  Der Webserver muss gestartet sein. Weiterhin muss die Anwendung über eine URL erreichbar sein. Es müssen mindestens 4 Ausstellungen vorhanden sein, zu denen mind. 1 Bild gehört.                      |
-| Testschritte        | 1. 1. Webbrowser öffnen <br> 2. URL der Anwendung eingeben und sicherstellen, dass die Startseite angezeigt wird <br> 3. Zählen, wie viele Ausstellungen auf der Startseite untereinander angezeigt werden                |
+| Testschritte        | 1. Webbrowser öffnen <br> 2. URL der Anwendung eingeben und sicherstellen, dass die Startseite angezeigt wird <br> 3. Zählen, wie viele Ausstellungen auf der Startseite untereinander angezeigt werden                |
 | Erwartetes Ergebnis | Es werden drei Ausstellungen angezeigt                                      |
 | Testergebnisse      | Negativ: Es werden *alle* vorhandenen Ausstellungen angezeigt.       |
 | Konsequenz          | [Issue #68](https://github.com/sqe-galerie/bildergalerie/issues/68) wurde erstellt.             |
@@ -41,22 +41,38 @@
 
 # Bereits automatisierte Test Cases
 
+## Backend
+
 | Titel               | E2E: Ausstellung anlegen                                                            |
 |---------------------|-------------------------------------------------------------------------------------------------|
 | ID                  | A-01                                                               |
 | Testbeschreibung    | Über das Backend eine neue Ausstellung anlegen                           |
 | Voraussetzungen     | Login mit Backend User                                              |
-| Testschritte        | 1. Zum Menüpunkt "Backend" wechseln <br> 2. Tab "Ausstellungen" klicken <br> 3. Button "Neue Ausstellung hinzufügen" klicken <br> 3. In Dialog Titel und Beschreibung der Ausstellung eingeben <br> 5 Button "Ausstellung hinzufügen" klicken                          |
+| Testschritte        | 1. Zum Menüpunkt "Backend" wechseln <br> 2. Tab "Ausstellungen" klicken <br> 3. Button "Neue Ausstellung hinzufügen" klicken <br> 4. In Dialog Titel und Beschreibung der Ausstellung eingeben <br> 5 Button "Ausstellung hinzufügen" klicken                          |
 | Erwartetes Ergebnis | Neue Ausstellung wird erstellt und auf der Übersicht aller Ausstellungen angezeigt                                           |
 | Testergebnisse      | siehe Travis |
 | Konsequenz          |                     |
-| Erstellungsdatum    | 15.01.2018                                      |
+| Erstellungsdatum    | 14.01.2018 von Philipp                                      |
 | Ausführungsdatum    | siehe Travis |
 | Ausgeführt von      | siehe Travis                              |
 
+| Titel               | E2E: Löschen einer Ausstellung                                                           |
+|---------------------|-------------------------------------------------------------------------------------------------|
+| ID                  | A-02                                                               |
+| Testbeschreibung    | Über das Backend eine existierende Ausstellung löschen                           |
+| Voraussetzungen     | Login mit Backend User; Eine Ausstellung wurde angelegt                                         |
+| Testschritte        | 1. Zum Menüpunkt "Backend" wechseln <br> 2. Tab "Ausstellungen" klicken <br> 3. X Button in Zeile der zu löschenden Ausstellung klicken <br> 3. Löschen der Ausstellung bestätigen                        |
+| Erwartetes Ergebnis | Ausstellung wird aus der Liste der Ausstellungen entfernt, Bilder der Ausstellung bleiben im System erhalten.                                          |
+| Testergebnisse      | siehe Travis |
+| Konsequenz          |                     |
+| Erstellungsdatum    | 14.01.2018 von Philipp                                      |
+| Ausführungsdatum    | siehe Travis |
+| Ausgeführt von      | siehe Travis                              |
+
+
 # Template
 
-| Titel               | Typ: Titel des Testfalls                                                                        |
+| Titel               | E2E: Titel des Testfalls                                                                        |
 |---------------------|-------------------------------------------------------------------------------------------------|
 | ID                  | eindeutige Nummer des Testfalls                                                                 |
 | Testbeschreibung    | Kurzbeschreibung des Testfalls                                                                  |
