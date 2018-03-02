@@ -70,6 +70,20 @@
 | Ausgeführt von      | siehe Travis                              |
 
 
+| Titel               | E2E: Ausstellungsdaten ändern                                                       |
+|---------------------|-------------------------------------------------------------------------------------------------|
+| ID                  | A-03                                                               |
+| Testbeschreibung    | Über das Backend Daten einer Ausstellung ändern                           |
+| Voraussetzungen     | Login mit Backend User; Eine Ausstellung wurde angelegt                                         |
+| Testschritte        | 1. Zum Menüpunkt ‚Backend‘ wechseln <br> 2.	Tab ‚Ausstellungen‘ klicken <br> 3.	Stift Button in der Spalte Titel/Thema der Ausstellung klicken, die geändert werden soll <br> 4. Daten (Titel/Thema, Beschreibung) in Popup ändern <br> 5. "Änderungen speichern" klicken um Änderungen zu übernehmen                       |
+| Erwartetes Ergebnis | Geänderte Ausstellungsdaten werden auf Übersicht im Backend und unter dem Menüpunkt "Gemälde" -> "Ausstellungen" geändert                                          |
+| Testergebnisse      | siehe Travis |
+| Konsequenz          |                     |
+| Erstellungsdatum    | 14.01.2018 von Philipp                                      |
+| Ausführungsdatum    | siehe Travis |
+| Ausgeführt von      | siehe Travis                              |
+
+
 # Template
 
 | Titel               | E2E: Titel des Testfalls                                                                        |
