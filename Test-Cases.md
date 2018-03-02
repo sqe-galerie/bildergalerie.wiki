@@ -39,6 +39,37 @@
 | Ausführungsdatum    | 01.03.2018 |
 | Ausgeführt von      | Felix                                               |
 
+| Titel               | Funktionaler-Test: Hinzufügen von Gemälden über Drag n Drop                                   |
+|---------------------|-------------------------------------------------------------------------------------------------|
+| ID                  | M-04                                                               |
+| Testbeschreibung    | Hinzufügen eines neuen Gemäldes über die Drag n Drop Funktion                           |
+| Voraussetzungen     | Login mit Backend User                                        |
+| Testschritte        | 1. Zum Menüpunkt "Backend" wechseln <br> 2.	Tab "Gemälde" klicken <br> Bilddatei auf das "Datei auswählen oder reinziehen" Feld ziehen                       |
+| Erwartetes Ergebnis | Hochgeladenes Bild wird unter "Lose Gemälde" gelistet              |
+| Testergebnisse      | Positiv: Hochgeladenes Bild wird unter dem Punkt lose Gemälde gelistet und kann weiter bearbeitet werden |
+| Konsequenz          |                     |
+| Erstellungsdatum    | 14.01.2018 von Philipp                                      |
+| Ausführungsdatum    | 21.01.2018  |
+| Ausgeführt von      | Philipp                              |
+
+
+| Titel               | Funktionaler-Test: Loses Gemälde zu Ausstellung hinzufügen                    |
+|---------------------|-------------------------------------------------------------------------------------------------|
+| ID                  | M-05                                                               |
+| Testbeschreibung    | Hinzufügen eines Gemäldes zu einer Ausstellung                           |
+| Voraussetzungen     | Login mit Backend User, Loses Gemälde wurde hochgeladen                       |
+| Testschritte        | 1.	Zum Menüpunkt "Backend" wechseln<br>2.	Tab "Gemälde" klicken<br>3.	Auf loses Gemälde unter Punkt "Lose Gemälde" klicken<br>4.	Schlagwörter, Titel, Material/Technik, Beschreibung eingeben<br> 5. Bei "Ausstellung" im Dropdown eine oder mehrere Ausstellungen auswählen. <br> 6. "Speichern" Button klicken |
+| Erwartetes Ergebnis | Gemälde wird in allen gewählten Ausstellungen angezeigt         |
+| Testergebnisse      | Positiv: Geändertes Gemälde wird korrekt auf allen gewählten Ausstellungsseiten angezeigt  |
+| Konsequenz          |                     |
+| Erstellungsdatum    | 14.01.2018 von Philipp                                      |
+| Ausführungsdatum    | 21.01.2018  |
+| Ausgeführt von      | Philipp                              |
+
+
+
+
+
 # Bereits automatisierte Test Cases
 
 ## Backend
@@ -77,6 +108,20 @@
 | Voraussetzungen     | Login mit Backend User; Eine Ausstellung wurde angelegt                                         |
 | Testschritte        | 1. Zum Menüpunkt ‚Backend‘ wechseln <br> 2.	Tab ‚Ausstellungen‘ klicken <br> 3.	Stift Button in der Spalte Titel/Thema der Ausstellung klicken, die geändert werden soll <br> 4. Daten (Titel/Thema, Beschreibung) in Popup ändern <br> 5. "Änderungen speichern" klicken um Änderungen zu übernehmen                       |
 | Erwartetes Ergebnis | Geänderte Ausstellungsdaten werden auf Übersicht im Backend und unter dem Menüpunkt "Gemälde" -> "Ausstellungen" geändert                                          |
+| Testergebnisse      | siehe Travis |
+| Konsequenz          |                     |
+| Erstellungsdatum    | 14.01.2018 von Philipp                                      |
+| Ausführungsdatum    | siehe Travis |
+| Ausgeführt von      | siehe Travis                              |
+
+
+| Titel               | E2E: Hinzufügen von Gemälden über das "Bild hinzufügen"-Formular                                |
+|---------------------|-------------------------------------------------------------------------------------------------|
+| ID                  | A-04                                                               |
+| Testbeschreibung    | Hochladen eines Gemäldes während der Erstellung eins neuen Gemäldes im System  |
+| Voraussetzungen     | Login mit Backend User                                        |
+| Testschritte        | 1. Zum Menüpunkt "Backend" wechseln<br>2. Tab "Gemälde" klicken<br>3. "Neues Gemälde hinzufügen" Button klicken<br>Über "Datei auswählen" Button Bilddatei hochladen<br>4. Einen Titel in das Input-Feld eintragen<br>5. Auf den "+"-Button klicken und eine neue Ausstellung hinzufügen ODER eine existierende Ausstellung auswählen<br> 5. In das Eingabefeld "Material/Technik" z.B. "Acryl" eintragen 6. Auf "Speichern" klicken                |
+| Erwartetes Ergebnis | Die Erfolgsmeldung "Das Bild wurde erfolgreich hinzugefügt." wird angezeigt.                                         |
 | Testergebnisse      | siehe Travis |
 | Konsequenz          |                     |
 | Erstellungsdatum    | 14.01.2018 von Philipp                                      |
