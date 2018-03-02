@@ -39,6 +39,20 @@
 | Ausführungsdatum    | 01.03.2018 |
 | Ausgeführt von      | Felix                                               |
 
+# Bereits automatisierte Test Cases
+
+| Titel               | E2E: Ausstellung anlegen                                                            |
+|---------------------|-------------------------------------------------------------------------------------------------|
+| ID                  | A-01                                                               |
+| Testbeschreibung    | Über das Backend eine neue Ausstellung anlegen                           |
+| Voraussetzungen     | Login mit Backend User                                              |
+| Testschritte        | 1. Zum Menüpunkt "Backend" wechseln <br> 2. Tab "Ausstellungen" klicken <br> 3. Button "Neue Ausstellung hinzufügen" klicken <br> 3. In Dialog Titel und Beschreibung der Ausstellung eingeben <br> 5 Button "Ausstellung hinzufügen" klicken                          |
+| Erwartetes Ergebnis | Neue Ausstellung wird erstellt und auf der Übersicht aller Ausstellungen angezeigt                                           |
+| Testergebnisse      | siehe Travis |
+| Konsequenz          |                     |
+| Erstellungsdatum    | 15.01.2018                                      |
+| Ausführungsdatum    | siehe Travis |
+| Ausgeführt von      | siehe Travis                              |
 
 # Template
 
